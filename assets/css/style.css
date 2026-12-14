@@ -583,7 +583,7 @@ strong { color: var(--ink); }
    ========================================================= */
 .hire-area {
   position: relative; padding: 185px 0; background-repeat: no-repeat; background-size: cover; background-position: center;
-  background-image: url("https://images.pexels.com/photos/8197544/pexels-photo-8197544.jpeg?auto=compress&cs=tinysrgb&w=1920");
+  background-image: url("https://images.pexels.com/photos/12172756/pexels-photo-12172756.jpeg?auto=compress&cs=tinysrgb&w=1920");
 }
 .hire-area::before { content: ""; position: absolute; inset: 0; background: rgb(10, 9, 7); opacity: .75; }
 .hire-content { position: relative; z-index: 5; max-width: 780px; margin: 0 auto; padding: 0 20px; text-align: center; }
@@ -773,7 +773,7 @@ strong { color: var(--ink); }
 .page-title-area {
   position: relative; z-index: 1; padding-top: 200px; padding-bottom: 160px;
   background-repeat: no-repeat; background-size: cover; background-position: center;
-  background-image: url("https://images.pexels.com/photos/39473887/pexels-photo-39473887.jpeg?auto=compress&cs=tinysrgb&w=1920");
+  background-image: url("https://images.pexels.com/photos/773297/pexels-photo-773297.jpeg?auto=compress&cs=tinysrgb&w=1920");
 }
 .page-title-area::before { content: ""; position: absolute; inset: 0; background: var(--ink); opacity: .8; z-index: -1; }
 .page-title-content { text-align: center; }
