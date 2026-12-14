@@ -16,3 +16,12 @@ American VIP Language Schools Kayaşehir şubesinin tanıtım sitesi. Saf HTML, 
 ## Yayın
 
 GitHub Pages, `main` dalının kök klasöründen yayınlar. Değişiklikten sonra build alıp commit/push yeterlidir.
+
+
+## Eğitim sayfaları
+Her programın ayrı sayfası `tools/gen_program_pages.py` ile `src/pages/` altına üretilir. Metni betikte düzenleyin, sonra:
+
+```
+python tools/gen_program_pages.py .
+node build.mjs
+```
