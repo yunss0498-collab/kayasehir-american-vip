@@ -42,6 +42,8 @@
   placeMega();
   window.addEventListener('resize', placeMega);
   window.addEventListener('load', placeMega);
+  // menü sabitlenince logo küçülür ve menü alanı kayar: panel konumu yeniden hesaplanır
+  window.addEventListener('scroll', placeMega, { passive: true });
   megaItems.forEach((li) => li.addEventListener('mouseenter', placeMega));
   megaItems.forEach((li) => {
     const panel = li.querySelector('.mega');

@@ -17,8 +17,9 @@
   --grey: #f7f3ea;      /* krem zemin */
   --muted: #9a9384;
   --topbar-h: 40px;
-  --headtop-h: 30px; /* siyah üst alan; logo kasesi buradan sarkar */
-  --menu-gap: 12px; /* üst alan ile menü paneli arasındaki kısa boşluk (arkasında video görünür) */
+  --headtop-h: 0px; /* eski kase tasarımından kalan üst alan; artık yok */
+  --menu-gap: 0px;
+  --nav-h: 96px; /* masaüstü menü çubuğu yüksekliği */
 }
 
 /* ---------- Temel ---------- */
@@ -1208,3 +1209,66 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
 .vip-strip__item div span { display: block; color: rgba(255, 255, 255, .7); font-size: 13px; line-height: 1.45; }
 @media (max-width: 991px) { .vip-strip__list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .vip-strip__list { grid-template-columns: minmax(0, 1fr); } }
+
+/* =========================================================
+   VIP MENÜ ÇUBUĞU — American VIP'e özgü (kase/kıvrımlı panel yok)
+   Videonun üstünde yarı saydam siyah cam çubuk, altın alt çizgi;
+   kaydırınca tam siyah ve sabit. Menü bağlantılarında altın alt çizgi.
+   ========================================================= */
+.header-top, .logo-bg, .menu-bg { display: none !important; }
+@media (min-width: 992px) {
+  .header-main {
+    top: var(--topbar-h); padding-bottom: 0;
+    background: linear-gradient(180deg, rgba(10, 9, 7, .92) 0%, rgba(10, 9, 7, .62) 100%);
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(201, 161, 74, .4);
+  }
+  /* altın çizginin ortasında parlayan ince ışık */
+  .header-main::after {
+    content: ""; display: block; position: absolute; left: 0; right: 0; top: auto; bottom: -1px; height: 1px; z-index: 1;
+    background: linear-gradient(90deg, transparent 0%, rgba(243, 221, 158, .9) 50%, transparent 100%); pointer-events: none;
+  }
+  .header-row { align-items: center; height: var(--nav-h); gap: 30px; }
+  .header-logo-col { width: auto; flex-shrink: 0; }
+  .header-menu-col { width: auto; flex: 1; min-width: 0; }
+  .logo { height: var(--nav-h); }
+  .logo__link img { max-width: 168px; }
+  .header__menu-area { width: 100%; margin-top: 0; background: transparent; border-radius: 0; align-items: center; justify-content: space-between; gap: 20px; }
+  .main-menu { --menu-px: 14px; margin: 0 auto; }
+  .main-menu > ul > li > a { padding-top: calc((var(--nav-h) - 20px) / 2); padding-bottom: calc((var(--nav-h) - 20px) / 2); letter-spacing: .04em; }
+  /* hap yerine altın alt çizgi */
+  .main-menu > ul > li > a::before {
+    left: var(--menu-px); right: var(--menu-px); top: auto; bottom: 26px; height: 2px; border-radius: 2px; transform: scaleX(0);
+    transform-origin: center; opacity: 1; visibility: visible; transition: transform .35s cubic-bezier(.25, .8, .25, 1);
+  }
+  .main-menu > ul > li.has-mega > a::before { right: calc(var(--menu-px) + 11px); }
+  .main-menu > ul > li:hover > a, .main-menu > ul > li:focus-within > a,
+  .main-menu > ul > li.is-current:hover > a, .main-menu > ul > li.is-current:focus-within > a { color: var(--gold-2); }
+  .main-menu > ul > li:hover > a::before, .main-menu > ul > li:focus-within > a::before, .main-menu > ul > li.is-current > a::before { transform: scaleX(1); }
+  .main-menu > ul > li.is-current > a { color: var(--gold-2); }
+  .mega { margin-top: 12px; border-top-width: 2px; }
+  .header__btn { left: 0; margin-top: 0; gap: 10px; }
+  .header__btn .grb-btn { height: 48px; line-height: 48px; border-radius: 30px; }
+  .header__info-btn { padding: 0 24px; }
+  .header__btn .grb-btn:not(.header__info-btn) { background: transparent; border: 1px solid rgba(201, 161, 74, .6); line-height: 46px; padding: 0 5px 0 18px; }
+  .header__btn .grb-btn:not(.header__info-btn):hover { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+  .header__btn .grb-btn i { border-radius: 50%; width: 32px; height: 32px; }
+  /* sabit hali: biraz daha ince, tam siyah */
+  .header-main.sticky { --nav-h: 78px; background: rgba(10, 9, 7, .97); border-bottom: 1px solid rgba(201, 161, 74, .4); }
+  .header-main.sticky .main-menu > ul > li > a::before { bottom: 18px; }
+  .header-main.sticky .logo__link img { max-width: 140px; }
+  /* video karşılama ve alt sayfa başlıkları menünün altından başlar */
+  .hero__content { padding-top: var(--nav-h); }
+  .page-title-area { padding-top: calc(var(--nav-h) + 110px); }
+}
+@media (min-width: 1200px) and (max-width: 1399px) {
+  .main-menu { --menu-px: 10px; }
+  .logo__link img { max-width: 150px; }
+  .header-row { gap: 20px; }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+  .main-menu { --menu-px: 8px; }
+  .main-menu > ul > li > a { font-size: 12px; letter-spacing: .02em; }
+  .logo__link img { max-width: 130px; }
+  .header-row { gap: 14px; }
+}
