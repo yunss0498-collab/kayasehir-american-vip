@@ -1389,12 +1389,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
 .pform__submit { width: 100%; justify-content: center; margin-top: 10px; border-radius: 6px; height: 54px; line-height: 54px; }
 .pform .form__status { width: auto; margin: 14px 0 0; }
 .pfeat { list-style: none; margin: 0; padding: 6px 22px; border: 1px solid #ece4d3; border-radius: 12px; background: #fff; }
-.pfeat li { display: flex; gap: 14px; padding: 16px 0; border-bottom: 1px solid #f1ebdf; }
+.pfeat li { display: flex; align-items: flex-start; gap: 16px; padding: 18px 0; border-bottom: 1px solid #f1ebdf; }
 .pfeat li:last-child { border-bottom: 0; }
-.pfeat__ico { flex-shrink: 0; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: var(--grey); color: var(--gold-deep); border: 1px solid rgba(201, 161, 74, .35); }
-.pfeat__ico .ico { width: 20px; height: 20px; }
+.pfeat .pfeat__ico { flex-shrink: 0; width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--gold-grad); color: var(--ink); box-shadow: 0 6px 14px rgba(140, 106, 36, .25); }
+.pfeat__ico .ico { display: block; width: 22px; height: 22px; margin: 0; }
 .pfeat strong { display: block; font-size: 15px; color: var(--ink); margin-bottom: 4px; }
-.pfeat span { display: block; font-size: 13.5px; line-height: 1.5; }
+.pfeat li > div > span { display: block; font-size: 13.5px; line-height: 1.5; }
 .ptest { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 24px; border-radius: 12px; background: var(--gold-grad); color: var(--ink); transition: transform .3s, box-shadow .3s; }
 .ptest small { display: block; font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; opacity: .75; }
 .ptest strong { display: block; font-size: 19px; margin-top: 4px; }
