@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&amp;family=Glory:wght@400;500&amp;family=Cairo:wght@200&amp;family=Titillium+Web:wght@300&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=cf76654a">
+  <link rel="stylesheet" href="assets/css/style.css?v=e9bcb7ff">
 
   <title>Kayaşehir American VIP | Yabancı Dil Kursu · Başakşehir</title>
   <meta name="description" content="Kayaşehir American VIP dil okulu: 7'den 70'e İngilizce, Almanca, Rusça, İspanyolca, Fransızca; 8 kişilik VIP sınıflar, VR destekli dersler, IELTS, TOEFL, YDS hazırlık. Park Mavera 2, her gün 09:00–21:30.">
@@ -335,129 +335,11 @@
         </div>
       </div>
     </div>
-    <a class="hero__scroll" href="#one-cikanlar" aria-label="Aşağı kaydır"><span></span></a>
+    <a class="hero__scroll" href="#egitimler" aria-label="Aşağı kaydır"><span></span></a>
     <button class="hero__toggle" type="button" data-video-toggle aria-label="Videoyu durdur"><svg class="ico"><use href="#i-pause"/></svg></button>
   </section>
 
-  <!-- Öne çıkanlar şeridi -->
-  <section class="vip-strip" id="one-cikanlar" aria-label="Öne çıkanlar">
-    <div class="container">
-      <ul class="vip-strip__list" data-wow>
-        <li class="vip-strip__item"><span class="vip-strip__ico"><svg class="ico"><use href="#i-users"/></svg></span><div><strong>8 kişilik VIP sınıflar</strong><span>Her öğrenciye derste söz düşer</span></div></li>
-        <li class="vip-strip__item"><span class="vip-strip__ico"><svg class="ico"><use href="#i-vr"/></svg></span><div><strong>VR destekli dersler</strong><span>Deneyimleyerek öğrenme</span></div></li>
-        <li class="vip-strip__item"><span class="vip-strip__ico"><svg class="ico"><use href="#i-crown"/></svg></span><div><strong>Sınırsız özel ders</strong><span>Grup derslerine ek, talep ettikçe</span></div></li>
-        <li class="vip-strip__item"><span class="vip-strip__ico"><svg class="ico"><use href="#i-globe"/></svg></span><div><strong>6 dilde eğitim</strong><span>İngilizce, Almanca, Rusça ve daha fazlası</span></div></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- 1. Form -->
-  <!-- Ana sayfa: yatay bilgi formu bandı (siyah-altın). Alanlar main.js içindeki ortak doğrulamayı kullanır. -->
-  <section class="lead-band" id="on-kayit" aria-labelledby="band-title">
-    <div class="container">
-      <div class="lead-band__box" data-wow>
-        <div class="lead-band__img" aria-hidden="true">
-          <img src="https://images.pexels.com/photos/8457446/pexels-photo-8457446.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" width="420" height="380" alt="" loading="lazy">
-        </div>
-        <form class="lead-band__form" id="band-form" action="iletisim.html" method="POST" data-ajax novalidate>
-          <p class="lead-band__eyebrow">Ücretsiz danışmanlık</p>
-          <h2 class="lead-band__title" id="band-title">Detaylı bilgi için <strong>formu doldurun</strong></h2>
-          <p class="lead-band__sub">Eğitim danışmanımız sizi arayıp size uygun programı birlikte belirlesin.</p>
-          <input type="hidden" name="_subject" value="Web sitesi: yeni ön kayıt talebi">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="Kaynak" value="Ana sayfa bilgi formu">
-          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <div class="lead-band__fields">
-            <div class="field ifield">
-              <label class="sr-only" for="b-name">Ad Soyad</label>
-              <svg class="ico" aria-hidden="true"><use href="#i-user"/></svg>
-              <input id="b-name" name="Ad Soyad" type="text" autocomplete="name" placeholder="Ad Soyad" required minlength="3">
-              <p class="field__error" id="b-name-err"></p>
-            </div>
-            <div class="field ifield">
-              <label class="sr-only" for="b-phone">Telefon</label>
-              <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>
-              <input id="b-phone" name="Telefon" type="tel" autocomplete="tel" inputmode="tel" placeholder="Telefon" required>
-              <p class="field__error" id="b-phone-err"></p>
-            </div>
-            <div class="field ifield">
-              <label class="sr-only" for="b-course">İlgilendiğiniz eğitim</label>
-              <svg class="ico" aria-hidden="true"><use href="#i-book"/></svg>
-              <select id="b-course" name="Eğitim" required>
-          <option value="">Lütfen Eğitim Seçiniz</option>
-          <option>Grup Eğitimi</option>
-          <option>Özel Ders (Birebir)</option>
-          <option>Online Eğitim</option>
-          <option>İlkokul İçin İngilizce</option>
-          <option>Ortaokul İçin İngilizce</option>
-          <option>Lise &amp; Yetişkin İçin İngilizce</option>
-          <option>Kurumsal İngilizce</option>
-          <option>Konuşma Kulübü</option>
-          <option>Sınavlara Hazırlık</option>
-          <option>Almanca</option>
-          <option>Rusça</option>
-          <option>İspanyolca</option>
-          <option>Fransızca</option>
-          <option>Türkçe (Yabancılar İçin)</option>
-
-              </select>
-              <p class="field__error" id="b-course-err"></p>
-            </div>
-            <button type="submit" class="lead-band__btn"><span data-label>Gönder</span></button>
-          </div>
-          <div class="field field--check lead-band__check">
-            <label class="check">
-              <input id="b-kvkk" name="KVKK onayı" type="checkbox" value="Onaylandı" required>
-              <span><a href="kvkk.html" target="_blank">KVKK aydınlatma metnini</a> okudum, benimle iletişime geçilmesini kabul ediyorum.</span>
-            </label>
-            <p class="field__error" id="b-kvkk-err"></p>
-          </div>
-          <div class="form__status" role="status" aria-live="polite"></div>
-        </form>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- 2. Hakkımızda -->
-  <section class="about__area" id="hakkimizda" aria-labelledby="about-title">
-    <div class="container">
-      <div class="row" data-wow>
-        <div class="col-xl-6 col-lg-5">
-          <div class="about__img mb-30">
-            <div class="about__img-inner">
-              <img src="https://images.pexels.com/photos/8457439/pexels-photo-8457439.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1080" width="540" height="618" alt="Okul koridorunda VR gözlük takan öğrenci" loading="lazy">
-            </div>
-            <div class="p-element">
-              <div class="ab-border" aria-hidden="true"></div>
-              <div class="award"><img src="assets/img/emblem.png" width="222" height="228" alt="American VIP Özgürlük Heykeli amblemi" loading="lazy"></div>
-              <div class="ab-image"><img src="https://images.pexels.com/photos/30917787/pexels-photo-30917787.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" width="344" height="400" alt="Sisler içinde altın meşaleli Özgürlük Heykeli" loading="lazy"></div>
-            </div>
-          </div>
-        </div>
-        <div class="col-xl-6 col-lg-7">
-          <div class="about__content mb-30">
-            <div class="section-title mb-30">
-              <div class="border-left"><div class="aciklama-logo"><img src="assets/img/logo.png" alt="American VIP" width="640" height="312" loading="lazy"></div></div>
-              <h2 class="ar3" id="about-title">HAKKIMIZDA</h2>
-            </div>
-            <p>Kayaşehir American VIP, Türkiye'nin pek çok il ve ilçesinde şubesi bulunan American VIP Language Schools'un Kayaşehir şubesidir. Park Mavera 2'deki sınıflarımızda 7'den 70'e herkese İngilizce başta olmak üzere birçok yabancı dilde eğitim veriyoruz. Dersler 8 kişilik VIP sınıflarda, VR gözlük destekli etkinliklerle ve konuşmaya ağırlık veren bir anlayışla ilerliyor.</p>
-            <ul class="about-points">
-              <li>
-                <div class="points-heading"><h3>Kayaşehir American VIP Language Schools</h3></div>
-                <p>Avrupa Dil Portfolyosu'na uygun, uluslararası standartta planlanan programlarımızda grup derslerine ek olarak sınırsız özel ders talep etme hakkınız var. Her öğrencimizin gelişimini takip ediyor, ihtiyacına göre yönlendiriyoruz.</p>
-              </li>
-            </ul>
-            <div class="about__btn st-1">
-              <a href="hakkimizda.html" class="grb-btn st-1">Devamını Oku<i><svg class="ico"><use href="#i-arrow"/></svg></i></a>
-              <a href="seviye-tespit-sinavi.html" class="grb-btn st-2">Seviyeni Test Et<i><svg class="ico"><use href="#i-arrow"/></svg></i></a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
+  <!-- 1. Eğitimlerimiz -->
   <!-- Eğitimlerimiz: solda program listesi, sağda üzerine gelinen programın görseli -->
   <section class="plist" id="egitimler" aria-labelledby="courses-title">
     <div class="container">
@@ -538,14 +420,94 @@
   </section>
 
 
+  <!-- 2. Biz kimiz? — solda metin, sağda fotoğraf ve amblem -->
+  <section class="hab" id="hakkimizda" aria-labelledby="about-title">
+    <span class="hab__mark" aria-hidden="true">American VIP</span>
+    <div class="container">
+      <div class="hab__grid">
+        <div class="hab__text" data-wow>
+          <div class="shead">
+            <span class="eyebrow">Biz kimiz?</span>
+            <h2 id="about-title"><span>Kayaşehir'in</span> <strong><em>VIP</em> dil okulu</strong></h2>
+          </div>
+          <p class="hab__lead">Kayaşehir American VIP, Türkiye'nin pek çok il ve ilçesinde şubesi bulunan American VIP Language Schools'un Kayaşehir şubesidir.</p>
+          <p>Park Mavera 2'deki sınıflarımızda 7'den 70'e herkese İngilizce başta olmak üzere birçok yabancı dilde eğitim veriyoruz. Dersler 8 kişilik VIP sınıflarda, VR gözlük destekli etkinliklerle ve konuşmaya ağırlık veren bir anlayışla ilerliyor.</p>
+          <a href="hakkimizda.html" class="grb-btn hab__btn">Daha fazla bilgi<i><svg class="ico"><use href="#i-arrow"/></svg></i></a>
+        </div>
+        <div class="hab__media" data-wow>
+          <img src="https://images.pexels.com/photos/8457439/pexels-photo-8457439.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1080" width="540" height="640" alt="Okul koridorunda VR gözlük takan öğrenci" loading="lazy">
+          <div class="hab__badge"><img src="assets/img/emblem.png" width="222" height="228" alt="American VIP Özgürlük Heykeli amblemi" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Eğitim modelimiz — siyah zemin: solda fotoğraf, sağda dört özellik ve seviyeler -->
+  <section class="model" aria-labelledby="model-title">
+    <div class="container">
+      <div class="model__grid">
+        <div class="model__media" data-wow>
+          <img src="https://images.pexels.com/photos/8457446/pexels-photo-8457446.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" width="560" height="640" alt="Okul koridorunda VR gözlükle ders yapan öğrenciler" loading="lazy">
+          <div class="model__badge"><b>VR</b><span>gözlük destekli derslerle deneyimleyerek öğrenme</span></div>
+        </div>
+        <div class="model__body" data-wow>
+          <div class="shead">
+            <span class="eyebrow">Eğitim modelimiz</span>
+            <h2 id="model-title"><span>Az kişi, çok pratik:</span> <strong>VIP eğitim modeli</strong></h2>
+          </div>
+          <ul class="model__list">
+            <li>
+              <h3>8 kişilik VIP sınıflar</h3>
+              <p>Sınıflar küçük olduğu için her derste söz sırası size de gelir; öğretmeniniz her öğrenciyle ayrı ayrı ilgilenir.</p>
+            </li>
+            <li>
+              <h3>VR destekli dersler</h3>
+              <p>Sanal gerçeklik gözlükleriyle farklı ortamlara girer, dili deneyimleyerek kullanırsınız.</p>
+            </li>
+            <li>
+              <h3>Sınırsız özel ders</h3>
+              <p>Grup derslerinize ek olarak, zorlandığınız konularda ihtiyaç duydukça özel ders talep edebilirsiniz.</p>
+            </li>
+            <li>
+              <h3>Konuşma Kulübü</h3>
+              <p>Sınıfta öğrendiklerinizi ders dışında, rahat bir ortamda konuşarak pekiştirirsiniz.</p>
+            </li>
+          </ul>
+          <div class="model__levels">
+            <div>
+              <h3>Avrupa Dil Portfolyosu'na uygun program</h3>
+              <p>Her öğrencimizin gelişimini takip ediyor, ihtiyacına göre bir üst seviyeye yönlendiriyoruz.</p>
+            </div>
+            <ol class="model__lv" aria-label="Seviyeler">
+              <li>A1</li><li>A2</li><li>B1</li><li>B2</li><li>C1</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Rakamlar — yalnızca sitede zaten yazan gerçek bilgiler; uydurma sayı eklenmez -->
+  <section class="stats" aria-label="Kısaca Kayaşehir American VIP">
+    <div class="container">
+      <ul class="stats__list" data-wow>
+        <li><b>8</b><span>Kişilik VIP sınıf</span></li>
+        <li><b>6</b><span>Dilde eğitim</span></li>
+        <li><b>7–70</b><span>Yaş arası herkese</span></li>
+        <li><b>7</b><span>Gün açık · 09:00–21:30</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5. Memnuniyetlerimiz -->
   <!-- Google yorumları: şubenin Google işletme profilindeki gerçek 5 yıldızlı yorumlar ("En yüksek puan" sıralaması, 2026-12-14), metinler olduğu gibi.
        Yeni yorum eklemek için bir <article class="review"> bloğunu kopyalayın. Uydurma yorum eklenmez. -->
   <section class="reviews" id="yorumlar" aria-labelledby="reviews-title">
     <div class="container">
       <div class="reviews__head" data-wow>
         <div class="shead">
-          <span class="eyebrow">Google Yorumları</span>
-          <h2 id="reviews-title"><span>Öğrencilerimiz ve velilerimiz</span> <strong>bizi anlatıyor</strong></h2>
+          <span class="eyebrow">Memnuniyetlerimiz</span>
+          <h2 id="reviews-title"><span>Öğrencilerimiz ve velilerimiz</span> <strong>anlatıyor</strong></h2>
         </div>
         <div class="reviews__ctrl">
           <a class="reviews__all" href="https://maps.google.com/?cid=8302269035240069476" target="_blank" rel="noopener">
@@ -634,22 +596,199 @@
   </section>
 
 
-  <!-- Seviye testi çağrısı -->
-  <section class="hire-area" aria-labelledby="hire-title">
+  <!-- 6. İlerleyiş haritası — dört adım ve seviye testi bandı -->
+  <section class="road" aria-labelledby="road-title">
     <div class="container">
-      <div class="hire-content" data-wow>
-        <div class="section-title mb-55">
-          <h2 class="k2 white-color" id="hire-title">Şimdi Yeni Bir Dil Öğrenmenin Tam Zamanı!</h2>
-          <p>SEVİYENİZİ TEST EDİN, SİZE UYGUN VIP PROGRAMI BERABER BULALIM</p>
+      <div class="shead shead--center" data-wow>
+        <span class="eyebrow">İlerleyiş haritası</span>
+        <h2 id="road-title"><span>Kayıttan ilk derse</span> <strong>dört kolay adım</strong></h2>
+        <p>Siz karar verin, gerisini birlikte planlayalım.</p>
+      </div>
+      <ol class="road__steps" data-wow>
+        <li>
+          <span class="road__no" aria-hidden="true">1</span>
+          <h3>Formu doldurun</h3>
+          <p>Adınızı ve telefonunuzu bırakın; eğitim danışmanımız sizi arasın.</p>
+        </li>
+        <li>
+          <span class="road__no" aria-hidden="true">2</span>
+          <h3>Danışmanla görüşün</h3>
+          <p>Hedefinizi konuşalım, size uygun programı ve ders saatlerini birlikte seçelim.</p>
+        </li>
+        <li>
+          <span class="road__no" aria-hidden="true">3</span>
+          <h3>Seviyenizi belirleyin</h3>
+          <p>Ücretsiz online sınavla ya da şubemizde yüz yüze seviyenizi öğrenin.</p>
+        </li>
+        <li>
+          <span class="road__no" aria-hidden="true">4</span>
+          <h3>Derse başlayın</h3>
+          <p>8 kişilik VIP sınıfınıza katılın, ilk dersten itibaren konuşmaya başlayın.</p>
+        </li>
+      </ol>
+      <div class="road__test" data-wow>
+        <div>
+          <span class="eyebrow">Seviyenizi ücretsiz öğrenin</span>
+          <p>Birkaç dakikalık online sınavla hangi seviyede olduğunuzu ve nereden başlamanız gerektiğini hemen görün.</p>
         </div>
-        <div class="hire-btn">
-          <a href="iletisim.html#form" class="grb-btn" data-lead><span class="ar4">Bilgi Al</span></a>
-          <a href="seviye-tespit-sinavi.html" class="grb-btn"><span class="ar4">Seviyeni Test Et</span></a>
+        <a class="grb-btn st-2 road__btn" href="seviye-tespit-sinavi.html">Teste Başla<i><svg class="ico"><use href="#i-arrow"/></svg></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Diğer yabancı diller — şehir fotoğraflı dil kartları (Pexels, ücretsiz lisans) -->
+  <section class="langs" aria-labelledby="langs-title">
+    <div class="container">
+      <div class="shead" data-wow>
+        <span class="eyebrow">Diğer yabancı diller</span>
+        <h2 id="langs-title"><span>İngilizcenin yanında</span> <strong>beş dil daha</strong></h2>
+        <p>Almanca, Fransızca, İspanyolca, Rusça ve yabancılar için Türkçe. Size özel planlanan birebir derslerle, dilerseniz online.</p>
+      </div>
+      <ul class="langs__grid" data-wow>
+        <li><a class="lang" href="ozel-dersler.html">
+          <img src="https://images.pexels.com/photos/35697979/pexels-photo-35697979.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" width="300" height="400" alt="" loading="lazy">
+          <span class="lang__body"><span class="lang__city">Berlin</span><span class="lang__name">Almanca</span><span class="lang__text">Günlük konuşmadan Almanca sınavlarına, hedefinize göre planlanan dersler.</span></span>
+        </a></li>
+        <li><a class="lang" href="ozel-dersler.html">
+          <img src="https://images.pexels.com/photos/11762493/pexels-photo-11762493.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" width="300" height="400" alt="" loading="lazy">
+          <span class="lang__body"><span class="lang__city">Paris</span><span class="lang__name">Fransızca</span><span class="lang__text">Avrupa'dan Afrika'ya geniş bir coğrafyada konuşulan dile size özel derslerle başlayın.</span></span>
+        </a></li>
+        <li><a class="lang" href="ozel-dersler.html">
+          <img src="https://images.pexels.com/photos/9846522/pexels-photo-9846522.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" width="300" height="400" alt="" loading="lazy">
+          <span class="lang__body"><span class="lang__city">Madrid</span><span class="lang__name">İspanyolca</span><span class="lang__text">Yirmiden fazla ülkenin resmî dilini kendi hızınızda öğrenin.</span></span>
+        </a></li>
+        <li><a class="lang" href="ozel-dersler.html">
+          <img src="https://images.pexels.com/photos/11741324/pexels-photo-11741324.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" width="300" height="400" alt="" loading="lazy">
+          <span class="lang__body"><span class="lang__city">Moskova</span><span class="lang__name">Rusça</span><span class="lang__text">İş ve seyahat için Rusçayı birebir derslerle, temelden öğrenin.</span></span>
+        </a></li>
+        <li><a class="lang" href="ozel-dersler.html">
+          <img src="https://images.pexels.com/photos/28764621/pexels-photo-28764621.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" width="300" height="400" alt="" loading="lazy">
+          <span class="lang__body"><span class="lang__city">İstanbul</span><span class="lang__name">Türkçe</span><span class="lang__text">Türkiye'de yaşayan yabancılar için günlük ve iş hayatına yönelik Türkçe.</span></span>
+        </a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 8. Bilgi formu — solda beyaz form kartı, sağda fotoğraf ve söz kareleri -->
+  <section class="cta" id="on-kayit" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta__grid">
+        <form class="cta__form" id="band-form" action="iletisim.html" method="POST" data-ajax novalidate data-wow>
+          <h2 class="cta__title" id="cta-title"><span>Yeni bir dil için</span> <strong>en doğru zaman bugün</strong></h2>
+          <input type="hidden" name="_subject" value="Web sitesi: yeni ön kayıt talebi">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="Kaynak" value="Ana sayfa bilgi formu">
+          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="cta__fields">
+            <div class="field">
+              <label for="b-name">Ad Soyad</label>
+              <input id="b-name" name="Ad Soyad" type="text" autocomplete="name" placeholder="Adınız ve soyadınız" required minlength="3">
+              <p class="field__error" id="b-name-err"></p>
+            </div>
+            <div class="field">
+              <label for="b-phone">Telefon</label>
+              <input id="b-phone" name="Telefon" type="tel" autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx" required>
+              <p class="field__error" id="b-phone-err"></p>
+            </div>
+            <div class="field">
+              <label for="b-email">E-posta <span>(isteğe bağlı)</span></label>
+              <input id="b-email" name="E-posta" type="email" autocomplete="email" placeholder="ornek@eposta.com">
+              <p class="field__error" id="b-email-err"></p>
+            </div>
+            <div class="field">
+              <label for="b-course">İlgilendiğiniz eğitim</label>
+              <select id="b-course" name="Eğitim" required>
+          <option value="">Lütfen Eğitim Seçiniz</option>
+          <option>Grup Eğitimi</option>
+          <option>Özel Ders (Birebir)</option>
+          <option>Online Eğitim</option>
+          <option>İlkokul İçin İngilizce</option>
+          <option>Ortaokul İçin İngilizce</option>
+          <option>Lise &amp; Yetişkin İçin İngilizce</option>
+          <option>Kurumsal İngilizce</option>
+          <option>Konuşma Kulübü</option>
+          <option>Sınavlara Hazırlık</option>
+          <option>Almanca</option>
+          <option>Rusça</option>
+          <option>İspanyolca</option>
+          <option>Fransızca</option>
+          <option>Türkçe (Yabancılar İçin)</option>
+
+              </select>
+              <p class="field__error" id="b-course-err"></p>
+            </div>
+          </div>
+          <div class="field field--check">
+            <label class="check">
+              <input id="b-kvkk" name="KVKK onayı" type="checkbox" value="Onaylandı" required>
+              <span><a href="kvkk.html" target="_blank">KVKK aydınlatma metnini</a> okudum, benimle iletişime geçilmesini kabul ediyorum.</span>
+            </label>
+            <p class="field__error" id="b-kvkk-err"></p>
+          </div>
+          <button type="submit" class="cta__btn"><span data-label>Beni Arayın</span><svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+          <div class="form__status" role="status" aria-live="polite"></div>
+        </form>
+        <div class="cta__tiles" data-wow>
+          <div class="cta__tile cta__tile--img"><img src="https://images.pexels.com/photos/6671683/pexels-photo-6671683.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" width="300" height="300" alt="" loading="lazy"></div>
+          <div class="cta__tile cta__tile--dark"><span class="cta__q" aria-hidden="true">“</span><p>Yeni bir dil, <em>yeni bir dünya.</em></p></div>
+          <div class="cta__tile cta__tile--light"><p>7'den 70'e dil eğitimi. <em>VIP ayrıcalığıyla.</em> American VIP.</p></div>
+          <div class="cta__tile cta__tile--img"><img src="https://images.pexels.com/photos/27585749/pexels-photo-27585749.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" width="300" height="300" alt="" loading="lazy"></div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- 9. Merak edilenler — solda başlık, sağda sorular (sss.html ile aynı liste) -->
+  <section class="hfaq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="hfaq__grid">
+        <div class="hfaq__head" data-wow>
+          <div class="shead">
+            <span class="eyebrow">Merak edilenler</span>
+            <h2 id="faq-title"><span>Sıkça sorulan</span> <strong>sorular</strong></h2>
+          </div>
+          <p>Kayıt olmadan önce en çok sorulan soruların cevaplarını burada bulabilirsiniz.</p>
+          <p class="hfaq__more">Başka bir sorunuz mu var? <a href="iletisim.html">Bize ulaşın <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></p>
+        </div>
+        <div class="faq__list" data-wow>
+          <!-- Sıkça sorulan sorular: ana sayfada ve sss.html'de aynı liste. Cevaplar yalnızca sitede zaten yazan bilgilere dayanır. -->
+            <details name="sss" open>
+              <summary>Seviye tespit sınavı ücretli mi?</summary>
+              <p>Hayır. Sitemizdeki online seviye tespit sınavı ücretsizdir ve sonucunuzu anında gösterir. Dilerseniz şubemize gelerek eğitim danışmanımızla yüz yüze de seviyenizi belirleyebilirsiniz.</p>
+            </details>
+            <details name="sss">
+              <summary>Şube hangi saatlerde açık?</summary>
+              <p>Haftanın yedi günü 09:00 – 21:30 arası açığız. Grup ders saatleri döneme ve seviyeye göre belirlenir; size uygun saatler için bizi arayın.</p>
+            </details>
+            <details name="sss">
+              <summary>Sınıflar kaç kişilik?</summary>
+              <p>Kayaşehir şubemizde grup dersleri 8 kişilik VIP sınıflarda yapılır.</p>
+            </details>
+            <details name="sss">
+              <summary>"Sınırsız özel ders" ne demek?</summary>
+              <p>Grup derslerinize ek olarak, ihtiyaç duyduğunuz konularda özel ders talep edebilirsiniz. Ayrıntıları ve planlamayı eğitim danışmanımız sizinle birlikte yapar.</p>
+            </details>
+            <details name="sss">
+              <summary>VR destekli ders nasıl oluyor?</summary>
+              <p>Derslerin bir bölümünde sanal gerçeklik (VR) gözlükleriyle farklı ortamlara girip dili deneyimleyerek kullanırsınız. Böylece öğrendikleriniz gerçek hayattaki durumlara daha kolay taşınır.</p>
+            </details>
+            <details name="sss">
+              <summary>Hangi dillerde eğitim veriyorsunuz?</summary>
+              <p>İngilizcenin yanında Almanca, Rusça, İspanyolca, Fransızca ve yabancılar için Türkçe eğitimleri sunuyoruz.</p>
+            </details>
+            <details name="sss">
+              <summary>Kurs ücretleri ne kadar?</summary>
+              <p>Ücretler programa, eğitim süresine ve grup ya da birebir tercihine göre değişir. Güncel fiyat, kampanya ve ödeme seçenekleri için formu doldurun ya da 0549 836 81 02 numarasını arayın.</p>
+            </details>
+            <details name="sss">
+              <summary>Çocuğum kaç yaşında başlayabilir?</summary>
+              <p>İlkokul çağından itibaren çocuklar için ayrı programlarımız var. Çocuğunuzun seviyesini ve yaşını değerlendirip uygun gruba yerleştiriyoruz; sitemizdeki çocuk seviye sınavını da birlikte çözebilirsiniz.</p>
+            </details>
+
+        </div>
+      </div>
+    </div>
+  </section>
 
 </main>
 
@@ -834,6 +973,6 @@
   </div>
 </dialog>
 
-<script src="assets/js/main.js?v=7936745a" defer></script>
+<script src="assets/js/main.js?v=687855e2" defer></script>
 </body>
 </html>
